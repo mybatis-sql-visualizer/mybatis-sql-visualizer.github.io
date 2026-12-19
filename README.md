@@ -1,8 +1,8 @@
 # mybatis-sql-visualizer.github.io
 
-MyBatis SQL Visualizer 的落地页，由 GitHub Pages 发布：<https://mybatis-sql-visualizer.github.io/>
+MyBatis SQL Visualizer 的二级域名入口，由 GitHub Pages 发布：<https://mybatis-sql-visualizer.github.io/>
 
-页面入口是 `index.html`（单文件、无构建依赖），改完直接提交即可，Pages 会自动重新发布。
+这个仓库不单独维护页面内容：`index.html` 只做跳转（meta refresh + `location.replace` + canonical），直接复用官网，避免维护两套。
 
 ## 相关链接
 
